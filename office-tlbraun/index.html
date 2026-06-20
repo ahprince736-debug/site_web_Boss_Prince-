@@ -1,0 +1,621 @@
+ <!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Office notarial TL Braun — L'exigence notariale au service de votre sécurité juridique. Droit de la famille, immobilier, successions, droit des affaires." />
+  <title>Office TL Braun — Notaire</title>
+
+  <!-- Polices Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Icônes Phosphor -->
+  <script src="https://unpkg.com/@phosphor-icons/web@2.1.1/src/index.js"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+
+  <!-- ═══════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════ -->
+  <nav class="nav nav-transparent" id="navbar">
+    <div class="nav-inner">
+
+      <!-- Logo -->
+      <a href="index.html" class="nav-logo">
+        <span class="nav-logo-titre">Office TL Braun</span>
+        <span class="nav-logo-sous">Notaire</span>
+      </a>
+
+      <!-- Liens desktop -->
+      <div class="nav-liens">
+        <a href="index.html"       class="nav-lien actif">Accueil</a>
+        <a href="a-propos.html"    class="nav-lien">Le cabinet</a>
+        <a href="nos-services.html" class="nav-lien">Services</a>
+        <a href="contact.html"     class="nav-lien nav-cta">Prendre rendez-vous</a>
+      </div>
+
+      <!-- Langues -->
+      <div class="nav-langue">
+        <button class="langue-btn actif" onclick="changerLangue('fr')">FR</button>
+        <span class="langue-sep">|</span>
+        <button class="langue-btn" onclick="changerLangue('en')">EN</button>
+        <span class="langue-sep">|</span>
+        <button class="langue-btn" onclick="changerLangue('de')">DE</button>
+      </div>
+
+      <!-- Burger mobile -->
+      <button class="nav-burger" id="burger" aria-label="Ouvrir le menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+  </nav>
+
+  <!-- Menu mobile -->
+  <div class="nav-mobile" id="nav-mobile">
+    <a href="index.html"        class="nav-mobile-lien">Accueil</a>
+    <a href="a-propos.html"     class="nav-mobile-lien">Le cabinet</a>
+    <a href="nos-services.html" class="nav-mobile-lien">Services</a>
+    <a href="contact.html"      class="nav-mobile-lien">Prendre rendez-vous</a>
+    <div class="nav-mobile-langue">
+      <button class="langue-btn actif" onclick="changerLangue('fr')">FR</button>
+      <span class="langue-sep">|</span>
+      <button class="langue-btn" onclick="changerLangue('en')">EN</button>
+      <span class="langue-sep">|</span>
+      <button class="langue-btn" onclick="changerLangue('de')">DE</button>
+    </div>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-fond"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-contenu container">
+      <div class="hero-texte">
+        <span class="surtitre fade-in">Office notarial — Maître Leon Thierry Braun</span>
+        <h1 class="hero-titre fade-in delai-1">
+          L'exigence notariale<br />
+          <em>au service de votre<br />sécurité juridique</em>
+        </h1>
+        <div class="ligne-or fade-in delai-2"></div>
+        <p class="hero-lead fade-in delai-2">
+          Un office fondé sur la confiance, l'écoute et la rigueur. 
+          Nous vous accompagnons dans chaque étape de votre vie juridique 
+          et patrimoniale, avec l'exigence que vous méritez.
+        </p>
+        <div class="hero-actions fade-in delai-3">
+          <a href="contact.html" class="btn btn-or btn-fleche">Prendre rendez-vous</a>
+          <a href="nos-services.html" class="btn btn-outline">Nos services</a>
+        </div>
+      </div>
+
+      <!-- Bloc chiffres -->
+      <div class="hero-chiffres fade-in delai-4">
+        <div class="hero-chiffre">
+          <span class="chiffre-valeur">15<span class="chiffre-plus">+</span></span>
+          <span class="chiffre-label">Années d'expérience</span>
+        </div>
+        <div class="hero-chiffre-sep"></div>
+        <div class="hero-chiffre">
+          <span class="chiffre-valeur">4</span>
+          <span class="chiffre-label">Domaines d'expertise</span>
+        </div>
+        <div class="hero-chiffre-sep"></div>
+        <div class="hero-chiffre">
+          <span class="chiffre-valeur">3</span>
+          <span class="chiffre-label">Langues</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero-scroll">
+      <span class="hero-scroll-texte">Découvrir</span>
+      <div class="hero-scroll-ligne"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       BANDEAU DE CONFIANCE INSTITUTIONNEL
+  ═══════════════════════════════════════ -->
+  <section class="bandeau-confiance">
+    <div class="container">
+      <div class="confiance-items">
+        <div class="confiance-item">
+          <i class="ph ph-bank"></i>
+          <span>Chambre des Notaires de [VILLE À COMPLÉTER]</span>
+        </div>
+        <div class="confiance-sep"></div>
+        <div class="confiance-item">
+          <i class="ph ph-certificate"></i>
+          <span>Assurance RCP [NOM ASSUREUR À COMPLÉTER]</span>
+        </div>
+        <div class="confiance-sep"></div>
+        <div class="confiance-item">
+          <i class="ph ph-identification-card"></i>
+          <span>CRPCEN n° [NUMÉRO À COMPLÉTER]</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       ESTIMATEUR DE FRAIS DE NOTAIRE
+  ═══════════════════════════════════════ -->
+  <section class="section-sm estimateur" id="estimateur">
+    <div class="container">
+
+      <div class="centrer fade-in">
+        <span class="surtitre">Outil pratique</span>
+        <h2>Estimez vos frais de notaire</h2>
+        <div class="ligne-or ligne-or-centre"></div>
+        <p class="lead">Obtenez une estimation indicative en quelques secondes pour votre projet immobilier.</p>
+      </div>
+
+      <div class="estimateur-carte fade-in delai-1">
+
+        <div class="estimateur-champ">
+          <label for="prix-bien" class="estimateur-label">Prix du bien</label>
+          <div class="estimateur-input-wrap">
+            <input
+              type="range"
+              id="prix-bien-slider"
+              min="50000"
+              max="1000000"
+              step="5000"
+              value="250000"
+              class="estimateur-slider"
+            />
+            <div class="estimateur-valeur">
+              <span id="prix-bien-affiche">250 000</span> €
+            </div>
+          </div>
+        </div>
+
+        <div class="estimateur-type">
+          <button class="estimateur-type-btn actif" data-type="ancien">Bien ancien</button>
+          <button class="estimateur-type-btn" data-type="neuf">Bien neuf / VEFA</button>
+        </div>
+
+        <div class="estimateur-resultat">
+          <div class="estimateur-resultat-ligne">
+            <span>Droits et taxes</span>
+            <span id="resultat-droits">—</span>
+          </div>
+          <div class="estimateur-resultat-ligne">
+            <span>Émoluments du notaire</span>
+            <span id="resultat-emoluments">—</span>
+          </div>
+          <div class="estimateur-resultat-ligne">
+            <span>Débours et formalités</span>
+            <span id="resultat-debours">—</span>
+          </div>
+          <div class="estimateur-resultat-total">
+            <span>Total estimé</span>
+            <span id="resultat-total">—</span>
+          </div>
+        </div>
+
+        <p class="estimateur-disclaimer">
+          <i class="ph ph-info"></i>
+          Cette estimation est indicative et ne remplace pas un devis personnalisé. Les montants exacts dépendent de la nature précise de la transaction.
+        </p>
+
+        <a href="contact.html" class="btn btn-or btn-fleche estimateur-cta">
+          Obtenir un devis précis
+        </a>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SECTION — 3 EXPERTISES PHARES
+  ═══════════════════════════════════════ -->
+  <section class="section expertises" id="expertises">
+    <div class="container">
+
+      <div class="centrer fade-in">
+        <span class="surtitre">Nos domaines</span>
+        <h2>Trois piliers d'expertise</h2>
+        <div class="ligne-or ligne-or-centre"></div>
+        <p class="lead">
+          Droit de la famille, immobilier privé et financement — 
+          des domaines où chaque acte engage votre avenir. 
+          Nous les traitons avec la précision qu'ils exigent.
+        </p>
+      </div>
+
+      <div class="grille-3 expertises-grille">
+
+        <div class="expertise-carte fade-in delai-1">
+          <div class="expertise-numero">01</div>
+          <div class="expertise-icone">
+            <i class="ph ph-users"></i>
+          </div>
+          <h3>Droit de la famille</h3>
+          <p>Contrats de mariage, PACS, donations entre époux, testaments et régimes matrimoniaux. Nous sécurisons les liens qui comptent.</p>
+          <a href="nos-services.html#famille" class="expertise-lien">
+            En savoir plus <i class="ph ph-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="expertise-carte expertise-carte-active fade-in delai-2">
+          <div class="expertise-numero">02</div>
+          <div class="expertise-icone">
+            <i class="ph ph-buildings"></i>
+          </div>
+          <h3>Immobilier privé</h3>
+          <p>Promesses de vente, actes authentiques, prêts hypothécaires, copropriété et VEFA. Chaque transaction mérite une sécurité absolue.</p>
+          <a href="nos-services.html#immobilier" class="expertise-lien">
+            En savoir plus <i class="ph ph-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="expertise-carte fade-in delai-3">
+          <div class="expertise-numero">03</div>
+          <div class="expertise-icone">
+            <i class="ph ph-bank"></i>
+          </div>
+          <h3>Financement</h3>
+          <p>Montage et sécurisation des financements immobiliers, refinancements et optimisation fiscale de vos investissements patrimoniaux.</p>
+          <a href="nos-services.html#financement" class="expertise-lien">
+            En savoir plus <i class="ph ph-arrow-right"></i>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       SECTION — PRÉSENTATION DU CABINET
+  ═══════════════════════════════════════ -->
+  <section class="section cabinet" id="cabinet">
+    <div class="container">
+      <div class="grille-2">
+
+        <!-- Image / visuel gauche -->
+        <div class="cabinet-visuel fade-in-gauche">
+          <div class="cabinet-image-cadre">
+            <div class="cabinet-image-fond"></div>
+            <div class="cabinet-badge">
+              <i class="ph ph-seal-check"></i>
+              <span>Office certifié</span>
+            </div>
+          </div>
+          <!-- Engagements en overlay -->
+          <div class="cabinet-engagements">
+            <div class="engagement">
+              <i class="ph ph-shield-check"></i>
+              <span>Intégrité</span>
+            </div>
+            <div class="engagement">
+              <i class="ph ph-magnifying-glass"></i>
+              <span>Rigueur</span>
+            </div>
+            <div class="engagement">
+              <i class="ph ph-handshake"></i>
+              <span>Proximité</span>
+            </div>
+            <div class="engagement">
+              <i class="ph ph-lightbulb"></i>
+              <span>Innovation</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Texte droite -->
+        <div class="cabinet-texte fade-in-droite">
+          <span class="surtitre">Le cabinet</span>
+          <h2>Un office fondé sur la confiance et l'écoute</h2>
+          <div class="ligne-or"></div>
+          <p>
+            Maître Leon Thierry Braun, diplômé d'une grande école de droit, 
+            a forgé son expertise au sein d'études réputées avant de créer 
+            son propre office notarial.
+          </p>
+          <p style="margin-top: 1rem;">
+            Entouré d'une équipe compétente et investie, il vous reçoit 
+            dans un cadre confidentiel et professionnel, où chaque dossier 
+            bénéficie d'une attention personnalisée et d'un suivi rigoureux.
+          </p>
+          <p style="margin-top: 1rem;">
+            Notre office travaille en trois langues — français, anglais et 
+            allemand — pour accompagner une clientèle internationale exigeante.
+          </p>
+          <a href="a-propos.html" class="btn btn-bordeaux btn-fleche" style="margin-top: 2rem;">
+            Découvrir le cabinet
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       SECTION — FOCUS DONATION
+  ═══════════════════════════════════════ -->
+  <section class="section-sm donation" id="donation">
+    <div class="container">
+
+      <div class="donation-inner">
+        <div class="donation-gauche fade-in-gauche">
+          <span class="surtitre">Focus juridique</span>
+          <h2>La donation entre vifs</h2>
+          <div class="ligne-or"></div>
+          <p>
+            La donation est un acte juridique par lequel une personne transmet 
+            de son vivant, de manière irrévocable, un bien à une autre personne. 
+            Cet acte authentique, obligatoirement rédigé devant notaire, 
+            vous permet d'organiser votre patrimoine avec sérénité.
+          </p>
+          <p style="margin-top: 1rem;">
+            Qu'il s'agisse d'une donation simple, d'une donation-partage ou 
+            d'une donation avec réserve d'usufruit, notre office vous conseille 
+            sur la solution la plus adaptée à votre situation familiale 
+            et fiscale.
+          </p>
+          <a href="contact.html" class="btn btn-or btn-fleche" style="margin-top: 2rem;">
+            Consulter un notaire
+          </a>
+        </div>
+
+        <div class="donation-droite fade-in-droite">
+          <div class="donation-types">
+            <div class="donation-type">
+              <div class="donation-type-icone"><i class="ph ph-gift"></i></div>
+              <div>
+                <h4>Donation simple</h4>
+                <p>Transmission directe d'un bien à un bénéficiaire choisi.</p>
+              </div>
+            </div>
+            <div class="donation-type">
+              <div class="donation-type-icone"><i class="ph ph-tree-structure"></i></div>
+              <div>
+                <h4>Donation-partage</h4>
+                <p>Répartition anticipée du patrimoine entre les héritiers.</p>
+              </div>
+            </div>
+            <div class="donation-type">
+              <div class="donation-type-icone"><i class="ph ph-house-line"></i></div>
+              <div>
+                <h4>Donation avec usufruit</h4>
+                <p>Transmission de la nue-propriété avec conservation des revenus.</p>
+              </div>
+            </div>
+            <div class="donation-type">
+              <div class="donation-type-icone"><i class="ph ph-heart"></i></div>
+              <div>
+                <h4>Donation entre époux</h4>
+                <p>Protection renforcée du conjoint survivant.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SECTION — ACTUALITÉS JURIDIQUES
+  ═══════════════════════════════════════ -->
+  <section class="section-sm actualites">
+    <div class="container">
+
+      <div class="centrer fade-in">
+        <span class="surtitre">Veille juridique</span>
+        <h2>Actualités &amp; conseils</h2>
+        <div class="ligne-or ligne-or-centre"></div>
+      </div>
+
+      <div class="grille-3 actualites-grille">
+
+        <article class="actualite-carte fade-in delai-1">
+          <div class="actualite-categorie">Successions</div>
+          <span class="actualite-date">Avril 2026</span>
+          <h3>Les nouvelles règles de la déclaration de succession</h3>
+          <p>Ce qui change dans les démarches et les délais à respecter après un décès.</p>
+          <a href="contact.html" class="actualite-lien">Lire la suite <i class="ph ph-arrow-right"></i></a>
+        </article>
+
+        <article class="actualite-carte fade-in delai-2">
+          <div class="actualite-categorie">Immobilier</div>
+          <span class="actualite-date">Mars 2026</span>
+          <h3>Diagnostic énergétique : impacts sur la vente immobilière</h3>
+          <p>Comment le DPE influence désormais la valeur et la négociation d'un bien.</p>
+          <a href="contact.html" class="actualite-lien">Lire la suite <i class="ph ph-arrow-right"></i></a>
+        </article>
+
+        <article class="actualite-carte fade-in delai-3">
+          <div class="actualite-categorie">Patrimoine</div>
+          <span class="actualite-date">Février 2026</span>
+          <h3>Donation-partage : anticiper la transmission familiale</h3>
+          <p>Les avantages fiscaux et juridiques d'une donation organisée du vivant.</p>
+          <a href="contact.html" class="actualite-lien">Lire la suite <i class="ph ph-arrow-right"></i></a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+<!-- ═══════════════════════════════════════
+       SECTION — TÉMOIGNAGES CLIENTS
+  ═══════════════════════════════════════ -->
+  <section class="section-sm temoignages" id="temoignages">
+    <div class="container">
+
+      <div class="centrer fade-in">
+        <span class="surtitre">Ils nous ont fait confiance</span>
+        <h2>Ce que disent nos clients</h2>
+        <div class="ligne-or ligne-or-centre"></div>
+      </div>
+
+      <div class="grille-3 temoignages-grille">
+
+        <div class="temoignage-carte fade-in delai-1">
+          <div class="temoignage-quote"><i class="ph ph-quotes"></i></div>
+          <div class="temoignage-etoiles">
+            <i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i>
+          </div>
+          <p class="temoignage-texte">Un accompagnement rigoureux et humain pour la transmission de notre patrimoine familial. Maître Braun a su nous rassurer à chaque étape.</p>
+          <div class="temoignage-auteur">
+            <div class="temoignage-avatar">SM</div>
+            <div>
+              <span class="temoignage-nom">Sophie M.</span>
+              <span class="temoignage-role">Donation familiale</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="temoignage-carte fade-in delai-2">
+          <div class="temoignage-quote"><i class="ph ph-quotes"></i></div>
+          <div class="temoignage-etoiles">
+            <i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i>
+          </div>
+          <p class="temoignage-texte">Réactivité exemplaire pour l'achat de notre maison. Toutes nos questions ont reçu des réponses claires, sans jargon inutile.</p>
+          <div class="temoignage-auteur">
+            <div class="temoignage-avatar">JD</div>
+            <div>
+              <span class="temoignage-nom">Julien D.</span>
+              <span class="temoignage-role">Acquisition immobilière</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="temoignage-carte fade-in delai-3">
+          <div class="temoignage-quote"><i class="ph ph-quotes"></i></div>
+          <div class="temoignage-etoiles">
+            <i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i>
+          </div>
+          <p class="temoignage-texte">Un suivi de succession traité avec beaucoup de tact dans une période difficile. Je recommande sans hésitation.</p>
+          <div class="temoignage-auteur">
+            <div class="temoignage-avatar">CL</div>
+            <div>
+              <span class="temoignage-nom">Claire L.</span>
+              <span class="temoignage-role">Succession</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- ═══════════════════════════════════════
+       SECTION — CTA FINAL
+  ═══════════════════════════════════════ -->
+  <section class="cta-section fade-in">
+    <div class="container">
+      <div class="cta-inner">
+        <div class="cta-texte">
+          <h2>Prenez contact avec l'Office TL Braun</h2>
+          <p>Pour toute demande d'information, prise de rendez-vous ou question relative à un dossier en cours, nous vous accueillons dans un cadre confidentiel et professionnel.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="contact.html" class="btn btn-or btn-fleche">Nous contacter</a>
+          <div class="cta-coordonnees">
+            <a href="tel:+33609802821" class="cta-coord-lien">
+              <i class="ph ph-phone"></i>
+              +33 6 09 80 28 21
+            </a>
+            <a href="mailto:info@office-tlbraune.fr" class="cta-coord-lien">
+              <i class="ph ph-envelope"></i>
+              info@office-tlbraune.fr
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+
+        <!-- Colonne 1 — Identité -->
+        <div>
+          <span class="footer-logo-titre">Office TL Braun</span>
+          <span class="footer-logo-sous">Notaire</span>
+          <p class="footer-desc">
+            Un office notarial fondé sur la confiance, l'exigence et l'écoute. 
+            Nous vous accompagnons dans chaque étape de votre vie juridique.
+          </p>
+        </div>
+
+        <!-- Colonne 2 — Navigation -->
+        <div>
+          <span class="footer-titre-col">Navigation</span>
+          <ul class="footer-liens">
+            <li><a href="index.html"        class="footer-lien">Accueil</a></li>
+            <li><a href="a-propos.html"     class="footer-lien">Le cabinet</a></li>
+            <li><a href="nos-services.html" class="footer-lien">Nos services</a></li>
+            <li><a href="contact.html"      class="footer-lien">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Colonne 3 — Contact -->
+        <div>
+          <span class="footer-titre-col">Contact</span>
+          <div class="footer-contact-item">
+            <i class="ph ph-phone footer-contact-icone"></i>
+            <span>+33 6 09 80 28 21</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="ph ph-envelope footer-contact-icone"></i>
+            <span>info@office-tlbraune.fr</span>
+          </div>
+          <div class="footer-contact-item" style="margin-top: 1.5rem;">
+            <span class="footer-titre-col" style="margin-bottom: 0;">Langues</span>
+          </div>
+          <p style="font-size: 0.875rem; color: rgba(255,255,255,0.5);">
+            Français &nbsp;·&nbsp; English &nbsp;·&nbsp; Deutsch
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Footer bottom -->
+      <div class="footer-bottom">
+        <p class="footer-copyright">
+          © 2026 Office TL Braun — Tous droits réservés
+        </p>
+        <div class="footer-mentions">
+          <a href="#" class="footer-mention-lien">Mentions légales</a>
+          <a href="#" class="footer-mention-lien">Politique de confidentialité</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- Scripts -->
+  <script src="animations.js"></script>
+  <script src="i18n.js"></script>
+  <script src="animations.js"></script>
+  <script src="estimateur.js"></script>
+  <script src="i18n.js"></script>
+
+</body>
+</html>

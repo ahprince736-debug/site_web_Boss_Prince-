@@ -1,0 +1,356 @@
+ <!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nos services notariaux — Droit immobilier, droit de la famille, successions et droit des affaires. Office TL Braun." />
+  <title>Nos services — Office TL Braun</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/@phosphor-icons/web@2.1.1/src/index.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="a-propos.css" />
+  <link rel="stylesheet" href="nos-services.css" />
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="nav nav-solide" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="nav-logo-titre">Office TL Braun</span>
+        <span class="nav-logo-sous">Notaire</span>
+      </a>
+      <div class="nav-liens">
+        <a href="index.html"        class="nav-lien"       data-i18n="nav.accueil">Accueil</a>
+        <a href="a-propos.html"     class="nav-lien"       data-i18n="nav.cabinet">Le cabinet</a>
+        <a href="nos-services.html" class="nav-lien actif" data-i18n="nav.services">Services</a>
+        <a href="contact.html"      class="nav-lien nav-cta" data-i18n="nav.contact">Prendre rendez-vous</a>
+      </div>
+      <div class="nav-langue">
+        <button class="langue-btn actif" onclick="changerLangue('fr')">FR</button>
+        <span class="langue-sep">|</span>
+        <button class="langue-btn" onclick="changerLangue('en')">EN</button>
+        <span class="langue-sep">|</span>
+        <button class="langue-btn" onclick="changerLangue('de')">DE</button>
+      </div>
+      <button class="nav-burger" id="burger" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav-mobile" id="nav-mobile">
+    <a href="index.html"        class="nav-mobile-lien" data-i18n="nav.accueil">Accueil</a>
+    <a href="a-propos.html"     class="nav-mobile-lien" data-i18n="nav.cabinet">Le cabinet</a>
+    <a href="nos-services.html" class="nav-mobile-lien" data-i18n="nav.services">Services</a>
+    <a href="contact.html"      class="nav-mobile-lien" data-i18n="nav.contact">Prendre rendez-vous</a>
+    <div class="nav-mobile-langue">
+      <button class="langue-btn actif" onclick="changerLangue('fr')">FR</button>
+      <span class="langue-sep">|</span>
+      <button class="langue-btn" onclick="changerLangue('en')">EN</button>
+      <span class="langue-sep">|</span>
+      <button class="langue-btn" onclick="changerLangue('de')">DE</button>
+    </div>
+  </div>
+
+
+  <!-- HERO -->
+  <section class="page-hero hero-services">
+    <div class="page-hero-fond"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="container page-hero-contenu">
+      <span class="surtitre fade-in" data-i18n="services.surtitre_hero">Notre expertise</span>
+      <h1 class="fade-in delai-1" data-i18n="services.titre_hero">Nos services</h1>
+      <div class="ligne-or fade-in delai-2"></div>
+      <p class="page-hero-lead fade-in delai-2" data-i18n="services.lead_hero">Quatre domaines d'expertise au service de votre sécurité juridique et patrimoniale.</p>
+      <div class="fil-ariane fade-in delai-3">
+        <a href="index.html" class="fil-lien" data-i18n="nav.accueil">Accueil</a>
+        <i class="ph ph-caret-right"></i>
+        <span data-i18n="nav.services">Nos services</span>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ONGLETS -->
+  <div class="services-nav-sticky">
+    <div class="container">
+      <div class="services-onglets">
+        <button class="onglet actif" data-cible="immobilier">
+          <i class="ph ph-buildings"></i>
+          <span data-i18n="services.onglet1">Droit immobilier</span>
+        </button>
+        <button class="onglet" data-cible="famille">
+          <i class="ph ph-users"></i>
+          <span data-i18n="services.onglet2">Droit de la famille</span>
+        </button>
+        <button class="onglet" data-cible="successions">
+          <i class="ph ph-scroll"></i>
+          <span data-i18n="services.onglet3">Successions</span>
+        </button>
+        <button class="onglet" data-cible="affaires">
+          <i class="ph ph-briefcase"></i>
+          <span data-i18n="services.onglet4">Droit des affaires</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- SERVICE 1 — IMMOBILIER -->
+  <section class="section service-section" id="immobilier">
+    <div class="container">
+      <div class="service-header fade-in">
+        <div class="service-header-icone"><i class="ph ph-buildings"></i></div>
+        <div>
+          <span class="surtitre">01 — Domaine</span>
+          <h2>Droit immobilier</h2>
+          <div class="ligne-or"></div>
+          <p class="lead">Chaque transaction immobilière mérite une sécurité absolue. Nous vous accompagnons de la promesse jusqu'à la remise des clés.</p>
+        </div>
+      </div>
+      <div class="grille-3 service-items">
+        <div class="service-item fade-in delai-1">
+          <div class="service-item-icone"><i class="ph ph-file-text"></i></div>
+          <h4>Promesses de vente</h4>
+          <p>Rédaction et sécurisation des avant-contrats — promesse unilatérale, compromis de vente et conditions suspensives.</p>
+        </div>
+        <div class="service-item fade-in delai-2">
+          <div class="service-item-icone"><i class="ph ph-seal"></i></div>
+          <h4>Actes authentiques</h4>
+          <p>Signature des actes définitifs de vente, vérification des titres de propriété et purge des hypothèques.</p>
+        </div>
+        <div class="service-item fade-in delai-3">
+          <div class="service-item-icone"><i class="ph ph-bank"></i></div>
+          <h4>Prêts hypothécaires</h4>
+          <p>Constitution et mainlevée d'hypothèques, prêts viagers hypothécaires et garanties immobilières.</p>
+        </div>
+        <div class="service-item fade-in delai-1">
+          <div class="service-item-icone"><i class="ph ph-buildings"></i></div>
+          <h4>Copropriété</h4>
+          <p>Règlements de copropriété, état descriptif de division et actes modificatifs de lots.</p>
+        </div>
+        <div class="service-item fade-in delai-2">
+          <div class="service-item-icone"><i class="ph ph-chart-line"></i></div>
+          <h4>Fiscalité immobilière</h4>
+          <p>Optimisation fiscale des transactions, plus-values, droits de mutation et exonérations applicables.</p>
+        </div>
+        <div class="service-item fade-in delai-3">
+          <div class="service-item-icone"><i class="ph ph-house-line"></i></div>
+          <h4>VEFA</h4>
+          <p>Vente en l'état futur d'achèvement — contrats de réservation, actes de vente et garanties légales.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- SERVICE 2 — FAMILLE -->
+  <section class="section service-section service-section-alt" id="famille">
+    <div class="container">
+      <div class="service-header fade-in">
+        <div class="service-header-icone"><i class="ph ph-users"></i></div>
+        <div>
+          <span class="surtitre">02 — Domaine</span>
+          <h2>Droit de la famille</h2>
+          <div class="ligne-or"></div>
+          <p class="lead">Nous sécurisons les liens qui comptent et vous conseillons dans les moments les plus importants de votre vie.</p>
+        </div>
+      </div>
+      <div class="grille-3 service-items">
+        <div class="service-item fade-in delai-1">
+          <div class="service-item-icone"><i class="ph ph-ring"></i></div>
+          <h4>Contrats de mariage</h4>
+          <p>Choix et rédaction du régime matrimonial adapté — séparation de biens, communauté universelle, participation aux acquêts.</p>
+        </div>
+        <div class="service-item fade-in delai-2">
+          <div class="service-item-icone"><i class="ph ph-heart"></i></div>
+          <h4>PACS</h4>
+          <p>Enregistrement, modification et dissolution du Pacte Civil de Solidarité, avec conseil sur les implications patrimoniales.</p>
+        </div>
+        <div class="service-item fade-in delai-3">
+          <div class="service-item-icone"><i class="ph ph-gift"></i></div>
+          <h4>Donations</h4>
+          <p>Donations simples, donations-partages, donations entre époux avec ou sans réserve d'usufruit.</p>
+        </div>
+        <div class="service-item fade-in delai-1">
+          <div class="service-item-icone"><i class="ph ph-scroll"></i></div>
+          <h4>Testaments</h4>
+          <p>Rédaction de testaments authentiques, dépôt de testaments olographes et conseils sur la réserve héréditaire.</p>
+        </div>
+        <div class="service-item fade-in delai-2">
+          <div class="service-item-icone"><i class="ph ph-arrows-left-right"></i></div>
+          <h4>Changement de régime</h4>
+          <p>Modification du régime matrimonial en cours de mariage et ses conséquences fiscales et patrimoniales.</p>
+        </div>
+        <div class="service-item fade-in delai-3">
+          <div class="service-item-icone"><i class="ph ph-shield-check"></i></div>
+          <h4>Tutelles & curatelles</h4>
+          <p>Habilitation familiale, mandat de protection future et mesures de protection des personnes vulnérables.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- SERVICE 3 — SUCCESSIONS -->
+  <section class="section service-section" id="successions">
+    <div class="container">
+      <div class="service-header fade-in">
+        <div class="service-header-icone"><i class="ph ph-scroll"></i></div>
+        <div>
+          <span class="surtitre">03 — Domaine</span>
+          <h2>Droit des successions</h2>
+          <div class="ligne-or"></div>
+          <p class="lead">La transmission d'un patrimoine est un acte majeur. Nous l'accompagnons avec rigueur, dans le respect de vos volontés et des droits de chacun.</p>
+        </div>
+      </div>
+      <div class="grille-3 service-items">
+        <div class="service-item fade-in delai-1">
+          <div class="service-item-icone"><i class="ph ph-folder-open"></i></div>
+          <h4>Ouverture de succession</h4>
+          <p>Acte de notoriété, identification des héritiers, inventaire du patrimoine et évaluation des biens.</p>
+        </div>
+        <div class="service-item fade-in delai-2">
+          <div class="service-item-icone"><i class="ph ph-file-text"></i></div>
+          <h4>Déclaration de succession</h4>
+          <p>Établissement de la déclaration fiscale, calcul et optimisation des droits de succession.</p>
+        </div>
+        <div class="service-item fade-in delai-3">
+          <div class="service-item-icone"><i class="ph ph-scales"></i></div>
+          <h4>Partage successoral</h4>
+          <p>Partage amiable ou judiciaire des biens, actes de partage et attribution des lots.</p>
+        </div>
+        <div class="service-item fade-in delai-1">
+          <div class="service-item-icone"><i class="ph ph-link"></i></div>
+          <h4>Indivision</h4>
+          <p>Gestion de l'indivision successorale, conventions d'indivision et sortie d'indivision.</p>
+        </div>
+        <div class="service-item fade-in delai-2">
+          <div class="service-item-icone"><i class="ph ph-split-horizontal"></i></div>
+          <h4>Démembrement</h4>
+          <p>Usufruit et nue-propriété — constitution, gestion et extinction du démembrement de propriété.</p>
+        </div>
+        <div class="service-item fade-in delai-3">
+          <div class="service-item-icone"><i class="ph ph-globe"></i></div>
+          <h4>Successions internationales</h4>
+          <p>Règlement des successions à dimension transfrontalière, en lien avec nos partenaires européens.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- SERVICE 4 — AFFAIRES -->
+  <section class="section service-section service-section-alt" id="affaires">
+    <div class="container">
+      <div class="service-header fade-in">
+        <div class="service-header-icone"><i class="ph ph-briefcase"></i></div>
+        <div>
+          <span class="surtitre">04 — Domaine</span>
+          <h2>Droit des affaires et du patrimoine</h2>
+          <div class="ligne-or"></div>
+          <p class="lead">Votre patrimoine professionnel mérite la même rigueur que votre patrimoine personnel. Nous sécurisons vos opérations avec expertise.</p>
+        </div>
+      </div>
+      <div class="grille-3 service-items">
+        <div class="service-item fade-in delai-1">
+          <div class="service-item-icone"><i class="ph ph-handshake"></i></div>
+          <h4>Transmission d'entreprise</h4>
+          <p>Cession de fonds de commerce, cession de parts sociales et protocoles de transmission.</p>
+        </div>
+        <div class="service-item fade-in delai-2">
+          <div class="service-item-icone"><i class="ph ph-storefront"></i></div>
+          <h4>Baux commerciaux</h4>
+          <p>Rédaction, cession et renouvellement de baux commerciaux et professionnels.</p>
+        </div>
+        <div class="service-item fade-in delai-3">
+          <div class="service-item-icone"><i class="ph ph-chart-pie"></i></div>
+          <h4>Optimisation fiscale</h4>
+          <p>Stratégies de transmission patrimoniale, holding familiale et optimisation des droits.</p>
+        </div>
+        <div class="service-item fade-in delai-1">
+          <div class="service-item-icone"><i class="ph ph-buildings"></i></div>
+          <h4>SCI & sociétés</h4>
+          <p>Constitution et gestion de sociétés civiles immobilières, statuts et modifications.</p>
+        </div>
+        <div class="service-item fade-in delai-2">
+          <div class="service-item-icone"><i class="ph ph-currency-circle-dollar"></i></div>
+          <h4>Crédit-bail immobilier</h4>
+          <p>Montage de crédit-bail, levée d'option et actes de vente en fin de contrat.</p>
+        </div>
+        <div class="service-item fade-in delai-3">
+          <div class="service-item-icone"><i class="ph ph-trophy"></i></div>
+          <h4>Pacte Dutreil</h4>
+          <p>Mise en place et suivi des engagements Dutreil pour la transmission d'entreprise à titre gratuit.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- CTA -->
+  <section class="cta-bas fade-in">
+    <div class="container">
+      <div class="cta-bas-inner">
+        <div>
+          <h2 data-i18n="services.cta_titre">Un besoin, une question ?</h2>
+          <p data-i18n="services.cta_texte">Contactez-nous pour un premier entretien confidentiel.</p>
+        </div>
+        <a href="contact.html" class="btn btn-or btn-fleche" data-i18n="services.btn_rdv">Prendre rendez-vous</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <span class="footer-logo-titre">Office TL Braun</span>
+          <span class="footer-logo-sous">Notaire</span>
+          <p class="footer-desc">Un office notarial fondé sur la confiance, l'exigence et l'écoute.</p>
+        </div>
+        <div>
+          <span class="footer-titre-col" data-i18n="footer.navigation">Navigation</span>
+          <ul class="footer-liens">
+            <li><a href="index.html"        class="footer-lien" data-i18n="nav.accueil">Accueil</a></li>
+            <li><a href="a-propos.html"     class="footer-lien" data-i18n="nav.cabinet">Le cabinet</a></li>
+            <li><a href="nos-services.html" class="footer-lien" data-i18n="nav.services">Services</a></li>
+            <li><a href="contact.html"      class="footer-lien" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <span class="footer-titre-col" data-i18n="footer.contact">Contact</span>
+          <div class="footer-contact-item">
+            <i class="ph ph-phone footer-contact-icone"></i>
+            <span>+33 6 09 80 28 21</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="ph ph-envelope footer-contact-icone"></i>
+            <span>info@office-tlbraune.fr</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright" data-i18n="footer.copyright">© 2026 Office TL Braun — Tous droits réservés</p>
+        <div class="footer-mentions">
+          <a href="#" class="footer-mention-lien" data-i18n="footer.mentions">Mentions légales</a>
+          <a href="#" class="footer-mention-lien" data-i18n="footer.confidentialite">Politique de confidentialité</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="animations.js"></script>
+  <script src="nos-services.js"></script>
+  <script src="i18n.js"></script>
+
+</body>
+</html>

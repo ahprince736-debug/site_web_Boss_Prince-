@@ -1,0 +1,292 @@
+ <!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contactez l'Office TL Braun — Prise de rendez-vous, demande d'information ou question relative à un dossier en cours." />
+  <title>Contact — Office TL Braun</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/@phosphor-icons/web@2.1.1/src/index.js"></script>
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="a-propos.css" />
+  <link rel="stylesheet" href="contact.css" />
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="nav nav-solide" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="nav-logo-titre">Office TL Braun</span>
+        <span class="nav-logo-sous">Notaire</span>
+      </a>
+      <div class="nav-liens">
+        <a href="index.html"        class="nav-lien"       data-i18n="nav.accueil">Accueil</a>
+        <a href="a-propos.html"     class="nav-lien"       data-i18n="nav.cabinet">Le cabinet</a>
+        <a href="nos-services.html" class="nav-lien"       data-i18n="nav.services">Services</a>
+        <a href="contact.html"      class="nav-lien nav-cta actif" data-i18n="nav.contact">Prendre rendez-vous</a>
+      </div>
+      <div class="nav-langue">
+        <button class="langue-btn actif" onclick="changerLangue('fr')">FR</button>
+        <span class="langue-sep">|</span>
+        <button class="langue-btn" onclick="changerLangue('en')">EN</button>
+        <span class="langue-sep">|</span>
+        <button class="langue-btn" onclick="changerLangue('de')">DE</button>
+      </div>
+      <button class="nav-burger" id="burger" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav-mobile" id="nav-mobile">
+    <a href="index.html"        class="nav-mobile-lien" data-i18n="nav.accueil">Accueil</a>
+    <a href="a-propos.html"     class="nav-mobile-lien" data-i18n="nav.cabinet">Le cabinet</a>
+    <a href="nos-services.html" class="nav-mobile-lien" data-i18n="nav.services">Services</a>
+    <a href="contact.html"      class="nav-mobile-lien" data-i18n="nav.contact">Prendre rendez-vous</a>
+    <div class="nav-mobile-langue">
+      <button class="langue-btn actif" onclick="changerLangue('fr')">FR</button>
+      <span class="langue-sep">|</span>
+      <button class="langue-btn" onclick="changerLangue('en')">EN</button>
+      <span class="langue-sep">|</span>
+      <button class="langue-btn" onclick="changerLangue('de')">DE</button>
+    </div>
+  </div>
+
+
+  <!-- HERO -->
+  <section class="page-hero hero-contact">
+    <div class="page-hero-fond"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="container page-hero-contenu">
+      <span class="surtitre fade-in" data-i18n="contact.surtitre_hero">Nous joindre</span>
+      <h1 class="fade-in delai-1" data-i18n="contact.titre_hero">Prendre rendez-vous</h1>
+      <div class="ligne-or fade-in delai-2"></div>
+      <p class="page-hero-lead fade-in delai-2" data-i18n="contact.lead_hero">Pour toute demande d'information, prise de rendez-vous ou question relative à un dossier en cours.</p>
+      <div class="fil-ariane fade-in delai-3">
+        <a href="index.html" class="fil-lien" data-i18n="nav.accueil">Accueil</a>
+        <i class="ph ph-caret-right"></i>
+        <span data-i18n="contact.titre_hero">Prendre rendez-vous</span>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- SECTION CONTACT -->
+  <section class="section contact-section">
+    <div class="container">
+      <div class="contact-grille">
+
+        <!-- Infos gauche -->
+        <div class="contact-infos fade-in-gauche">
+          <div class="contact-intro">
+            <span class="surtitre" data-i18n="contact.surtitre_infos">L'office</span>
+            <h2 data-i18n="contact.titre_infos">Nous sommes à votre écoute</h2>
+            <div class="ligne-or"></div>
+            <p data-i18n="contact.intro_texte">Nous vous accueillons dans un cadre confidentiel et professionnel. Chaque demande reçoit une réponse personnalisée dans les meilleurs délais.</p>
+          </div>
+
+          <div class="contact-coords">
+            <div class="contact-coord-item">
+              <div class="contact-coord-icone"><i class="ph ph-phone"></i></div>
+              <div class="contact-coord-texte">
+                <span class="contact-coord-label" data-i18n="contact.label_tel">Téléphone</span>
+                <a href="tel:+33609802821" class="contact-coord-valeur">+33 6 09 80 28 21</a>
+              </div>
+            </div>
+            <div class="contact-coord-item">
+              <div class="contact-coord-icone"><i class="ph ph-envelope"></i></div>
+              <div class="contact-coord-texte">
+                <span class="contact-coord-label" data-i18n="contact.label_email">Email</span>
+                <a href="mailto:info@office-tlbraune.fr" class="contact-coord-valeur">info@office-tlbraune.fr</a>
+              </div>
+            </div>
+            <div class="contact-coord-item">
+              <div class="contact-coord-icone"><i class="ph ph-linkedin-logo"></i></div>
+              <div class="contact-coord-texte">
+                <span class="contact-coord-label" data-i18n="contact.label_linkedin">LinkedIn</span>
+                <a href="https://linkedin.com" target="_blank" rel="noopener" class="contact-coord-valeur">Office TL Braun</a>
+              </div>
+            </div>
+            <div class="contact-coord-item">
+              <div class="contact-coord-icone"><i class="ph ph-translate"></i></div>
+              <div class="contact-coord-texte">
+                <span class="contact-coord-label" data-i18n="contact.label_langues">Langues</span>
+                <span class="contact-coord-valeur">Français · English · Deutsch</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-garanties">
+            <div class="contact-garantie">
+              <i class="ph ph-lock"></i>
+              <span data-i18n="contact.garantie1">Confidentialité absolue garantie</span>
+            </div>
+            <div class="contact-garantie">
+              <i class="ph ph-clock"></i>
+              <span data-i18n="contact.garantie2">Réponse sous 24h ouvrées</span>
+            </div>
+            <div class="contact-garantie">
+              <i class="ph ph-shield-check"></i>
+              <span data-i18n="contact.garantie3">Données protégées — RGPD</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formulaire droite -->
+        <div class="contact-formulaire-wrap fade-in-droite">
+          <div class="contact-formulaire-card">
+
+            <div class="formulaire-titre">
+              <h3 data-i18n="contact.form_titre">Envoyer un message</h3>
+              <p data-i18n="contact.form_requis">Tous les champs marqués * sont obligatoires.</p>
+            </div>
+
+            <div class="form-succes" id="form-succes">
+              <i class="ph ph-check-circle"></i>
+              <h4 data-i18n="contact.succes_titre">Message envoyé !</h4>
+              <p data-i18n="contact.succes_texte">Nous vous répondrons dans les 24h ouvrées.</p>
+            </div>
+
+            <div class="form-erreur" id="form-erreur">
+              <i class="ph ph-warning"></i>
+              <p data-i18n="contact.erreur_texte">Une erreur est survenue. Veuillez réessayer ou nous contacter par téléphone.</p>
+            </div>
+
+            <div id="formulaire-contenu">
+
+              <div class="form-ligne">
+                <div class="form-champ">
+                  <label class="form-label" for="nom" data-i18n="contact.label_nom">Nom *</label>
+                  <input class="form-input" type="text" id="nom" name="nom"
+                    placeholder="Votre nom"
+                    data-i18n-placeholder="contact.label_nom"
+                    autocomplete="family-name" required />
+                  <span class="form-erreur-champ" id="erreur-nom"></span>
+                </div>
+                <div class="form-champ">
+                  <label class="form-label" for="prenom" data-i18n="contact.label_prenom">Prénom *</label>
+                  <input class="form-input" type="text" id="prenom" name="prenom"
+                    placeholder="Votre prénom"
+                    data-i18n-placeholder="contact.label_prenom"
+                    autocomplete="given-name" required />
+                  <span class="form-erreur-champ" id="erreur-prenom"></span>
+                </div>
+              </div>
+
+              <div class="form-champ">
+                <label class="form-label" for="email" data-i18n="contact.label_email_form">Email *</label>
+                <input class="form-input" type="email" id="email" name="email"
+                  placeholder="votre@email.com"
+                  autocomplete="email" required />
+                <span class="form-erreur-champ" id="erreur-email"></span>
+              </div>
+
+              <div class="form-champ">
+                <label class="form-label" for="telephone" data-i18n="contact.label_tel_form">Téléphone</label>
+                <input class="form-input" type="tel" id="telephone" name="telephone"
+                  placeholder="+33 6 00 00 00 00"
+                  autocomplete="tel" />
+              </div>
+
+              <div class="form-champ">
+                <label class="form-label" for="objet" data-i18n="contact.label_objet">Objet de la demande *</label>
+                <select class="form-input form-select" id="objet" name="objet" required>
+                  <option value="" disabled selected data-i18n="contact.objet_placeholder">Sélectionnez un domaine</option>
+                  <option value="immobilier" data-i18n="contact.objet_immobilier">Droit immobilier</option>
+                  <option value="famille"    data-i18n="contact.objet_famille">Droit de la famille</option>
+                  <option value="succession" data-i18n="contact.objet_succession">Successions</option>
+                  <option value="affaires"   data-i18n="contact.objet_affaires">Droit des affaires</option>
+                  <option value="autre"      data-i18n="contact.objet_autre">Autre demande</option>
+                </select>
+                <span class="form-erreur-champ" id="erreur-objet"></span>
+              </div>
+
+              <div class="form-champ">
+                <label class="form-label" for="message" data-i18n="contact.label_message">Message *</label>
+                <textarea class="form-input form-textarea" id="message" name="message"
+                  placeholder="Décrivez brièvement votre situation ou votre demande..."
+                  data-i18n-placeholder="contact.message_placeholder"
+                  rows="5" required></textarea>
+                <span class="form-erreur-champ" id="erreur-message"></span>
+                <span class="form-compteur" id="compteur">0 / 1000</span>
+              </div>
+
+              <div class="form-consentement">
+                <label class="form-checkbox-label">
+                  <input type="checkbox" id="rgpd" name="rgpd" required />
+                  <span class="form-checkbox-custom"></span>
+                  <span data-i18n="contact.rgpd_texte">J'accepte que mes données soient utilisées pour traiter ma demande, conformément à la <a href="#" class="form-lien-rgpd">politique de confidentialité</a>. *</span>
+                </label>
+                <span class="form-erreur-champ" id="erreur-rgpd"></span>
+              </div>
+                  <div class="cf-turnstile" data-sitekey="VOTRE_CLE_PUBLIQUE_TURNSTILE_ICI" style="margin-bottom: 1.5rem;">
+                    
+                  </div>
+              <button class="btn btn-bordeaux btn-fleche form-btn-envoi"
+                id="btn-envoi" type="button"
+                data-i18n="contact.btn_envoyer"
+                onclick="envoyerFormulaire()">
+                Envoyer le message
+              </button>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <span class="footer-logo-titre">Office TL Braun</span>
+          <span class="footer-logo-sous">Notaire</span>
+          <p class="footer-desc">Un office notarial fondé sur la confiance, l'exigence et l'écoute.</p>
+        </div>
+        <div>
+          <span class="footer-titre-col" data-i18n="footer.navigation">Navigation</span>
+          <ul class="footer-liens">
+            <li><a href="index.html"        class="footer-lien" data-i18n="nav.accueil">Accueil</a></li>
+            <li><a href="a-propos.html"     class="footer-lien" data-i18n="nav.cabinet">Le cabinet</a></li>
+            <li><a href="nos-services.html" class="footer-lien" data-i18n="nav.services">Services</a></li>
+            <li><a href="contact.html"      class="footer-lien" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <span class="footer-titre-col" data-i18n="footer.contact">Contact</span>
+          <div class="footer-contact-item">
+            <i class="ph ph-phone footer-contact-icone"></i>
+            <span>+33 6 09 80 28 21</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="ph ph-envelope footer-contact-icone"></i>
+            <span>info@office-tlbraune.fr</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright" data-i18n="footer.copyright">© 2026 Office TL Braun — Tous droits réservés</p>
+        <div class="footer-mentions">
+          <a href="#" class="footer-mention-lien" data-i18n="footer.mentions">Mentions légales</a>
+          <a href="#" class="footer-mention-lien" data-i18n="footer.confidentialite">Politique de confidentialité</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="animations.js"></script>
+  <script src="contact.js"></script>
+  <script src="i18n.js"></script>
+
+</body>
+</html>

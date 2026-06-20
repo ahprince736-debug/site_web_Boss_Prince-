@@ -1,0 +1,295 @@
+/* ============================================
+   A-PROPOS.CSS — Version corrigée
+============================================ */
+
+/* ── Hero page intérieure ─────────────────── */
+.page-hero {
+  position: relative;
+  padding: calc(var(--nav-height) + 5rem) 0 4rem;
+  overflow: hidden;
+}
+.page-hero {
+  overflow: hidden;
+}
+
+.page-hero-fond {
+  position: absolute;
+  inset: -5%;
+  background-size: cover;
+  background-position: center 30%;
+  background-repeat: no-repeat;
+  animation: kenburns 10s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@keyframes kenburns {
+  0%   { transform: scale(1) translate(0, 0); }
+  100% { transform: scale(1.12) translate(-1%, -1.5%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-hero-fond { animation: none; }
+}
+
+/* Page Le cabinet */
+.hero-cabinet .page-hero-fond {
+  background-image:
+     
+    url("images/hero-cabinet.jpg");
+}
+
+/* Page Nos services */
+.hero-services .page-hero-fond {
+  background-image:
+     
+    url("images/hero-services.jpg");
+  background-position: center 40%;
+}
+
+/* Page Contact */
+.hero-contact .page-hero-fond {
+  background-image:
+     
+    url("images/hero-contact.jpg");
+  background-position: center 45%;
+}
+.page-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none'%3E%3Cg fill='%23C5A059' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+.page-hero-contenu {
+  position: relative;
+  z-index: 2;
+}
+ .page-hero-contenu h1 {
+  color: var(--blanc);
+  font-size: var(--t-4xl);
+  margin-bottom: 1rem;
+  text-shadow: 0 2px 16px rgba(0,0,0,0.45);
+}
+
+.page-hero-lead {
+  color: rgba(255,255,255,0.92);
+  font-size: var(--t-md);
+  max-width: 500px;
+  margin-bottom: 1.5rem;
+  text-shadow: 0 2px 12px rgba(0,0,0,0.5);
+}
+.fil-ariane {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--t-sm);
+  color: rgba(255,255,255,0.75);
+  text-shadow: 0 1px 8px rgba(0,0,0,0.4);
+}
+.fil-lien { color: rgba(255,255,255,0.5); transition: color var(--transition); }
+.fil-lien:hover { color: var(--or); }
+.fil-ariane i   { font-size: 12px; }
+.fil-ariane span { color: var(--or); }
+
+
+/* ── Portrait ─────────────────────────────── */
+.portrait { background: var(--ivoire); }
+
+.portrait-cadre {
+  position: relative;
+  height: 420px;
+  background: linear-gradient(135deg, var(--bordeaux-dark), var(--bordeaux));
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.portrait-initiales {
+  font-family: var(--font-titre);
+  font-size: 7rem;
+  font-weight: 700;
+  color: rgba(197,160,89,0.2);
+  letter-spacing: -0.04em;
+  user-select: none;
+}
+.portrait-decoration {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 4px;
+  background: linear-gradient(to right, transparent, var(--or), transparent);
+}
+.portrait-citation {
+  background: var(--blanc);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  margin-top: 1.5rem;
+  box-shadow: var(--ombre-douce);
+  border-left: 3px solid var(--or);
+}
+.portrait-citation i {
+  color: var(--or);
+  font-size: 1.5rem;
+  display: block;
+  margin-bottom: 0.75rem;
+}
+.portrait-citation p {
+  font-family: var(--font-titre);
+  font-style: italic;
+  font-size: var(--t-md);
+  color: var(--bordeaux-dark);
+  line-height: 1.6;
+  margin-bottom: 0.75rem;
+}
+.portrait-citation span {
+  font-size: var(--t-sm);
+  color: var(--gris-texte);
+  font-weight: 500;
+}
+.portrait-infos {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--ivoire-dark);
+}
+.portrait-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+.portrait-info i {
+  color: var(--or);
+  font-size: 22px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.portrait-info strong {
+  display: block;
+  font-size: var(--t-sm);
+  font-weight: 600;
+  color: var(--bordeaux-dark);
+  margin-bottom: 2px;
+}
+.portrait-info span {
+  font-size: var(--t-sm);
+  color: var(--gris-texte);
+}
+
+
+/* ── Engagements ──────────────────────────── */
+.engagements-section { background: var(--gris-clair); }
+
+.engagements-grille {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-top: var(--space-xl);
+}
+
+.engagement-card {
+  background: var(--blanc);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  box-shadow: var(--ombre-douce);
+  position: relative;
+  overflow: hidden;
+  transition: transform var(--transition), box-shadow var(--transition);
+  border-top: 3px solid var(--or);
+  text-align: left;
+}
+.engagement-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--ombre-forte);
+}
+.engagement-card-numero {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.5rem;
+  font-family: var(--font-titre);
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--or-pale);
+  line-height: 1;
+  user-select: none;
+}
+.engagement-card-icone {
+  width: 52px;
+  height: 52px;
+  background: var(--or-pale);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--bordeaux);
+  font-size: 24px;
+  margin-bottom: 1.25rem;
+}
+.engagement-card h3 {
+  margin-bottom: 0.75rem;
+  text-align: left;
+}
+.engagement-card p {
+  font-size: var(--t-sm);
+  text-align: left;
+}
+
+
+/* ── Chiffres clés ────────────────────────── */
+.chiffres-section {
+  background: linear-gradient(135deg, var(--bordeaux-dark), var(--bordeaux));
+}
+.chiffres-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+}
+.chiffre-bloc { text-align: center; }
+.chiffre-grand {
+  display: block;
+  font-family: var(--font-titre);
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: var(--or);
+  line-height: 1;
+}
+.chiffre-grand sup { font-size: 1.75rem; vertical-align: super; }
+.chiffre-desc {
+  display: block;
+  font-size: var(--t-sm);
+  color: rgba(255,255,255,0.6);
+  margin-top: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.chiffres-sep {
+  width: 1px;
+  height: 60px;
+  background: rgba(197,160,89,0.25);
+}
+
+
+/* ── CTA bas ──────────────────────────────── */
+.cta-bas {
+  background: var(--ivoire-dark);
+  padding: var(--space-xl) 0;
+}
+.cta-bas-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-lg);
+}
+.cta-bas-inner h2 { font-size: var(--t-2xl); margin-bottom: 0.5rem; }
+.cta-bas-inner p  { font-size: var(--t-base); color: var(--gris-texte); }
+
+
+/* ── Responsive ───────────────────────────── */
+@media (max-width: 768px) {
+  .page-hero-contenu h1 { font-size: var(--t-3xl); }
+  .engagements-grille   { grid-template-columns: 1fr; }
+  .chiffres-sep         { width: 60px; height: 1px; }
+  .chiffres-inner       { gap: 2rem; }
+  .cta-bas-inner        { flex-direction: column; text-align: center; }
+}

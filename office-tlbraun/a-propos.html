@@ -1,0 +1,266 @@
+ <!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Découvrez Maître Leon Thierry Braun, notaire — Son parcours, ses engagements et l'équipe de l'Office TL Braun." />
+  <title>Le cabinet — Office TL Braun</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/@phosphor-icons/web@2.1.1/src/index.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="a-propos.css" />
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="nav nav-solide" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="nav-logo-titre">Office TL Braun</span>
+        <span class="nav-logo-sous">Notaire</span>
+      </a>
+      <div class="nav-liens">
+        <a href="index.html"        class="nav-lien"       data-i18n="nav.accueil">Accueil</a>
+        <a href="a-propos.html"     class="nav-lien actif" data-i18n="nav.cabinet">Le cabinet</a>
+        <a href="nos-services.html" class="nav-lien"       data-i18n="nav.services">Services</a>
+        <a href="contact.html"      class="nav-lien nav-cta" data-i18n="nav.contact">Prendre rendez-vous</a>
+      </div>
+      <div class="nav-langue">
+        <button class="langue-btn actif" onclick="changerLangue('fr')">FR</button>
+        <span class="langue-sep">|</span>
+        <button class="langue-btn" onclick="changerLangue('en')">EN</button>
+        <span class="langue-sep">|</span>
+        <button class="langue-btn" onclick="changerLangue('de')">DE</button>
+      </div>
+      <button class="nav-burger" id="burger" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav-mobile" id="nav-mobile">
+    <a href="index.html"        class="nav-mobile-lien" data-i18n="nav.accueil">Accueil</a>
+    <a href="a-propos.html"     class="nav-mobile-lien" data-i18n="nav.cabinet">Le cabinet</a>
+    <a href="nos-services.html" class="nav-mobile-lien" data-i18n="nav.services">Services</a>
+    <a href="contact.html"      class="nav-mobile-lien" data-i18n="nav.contact">Prendre rendez-vous</a>
+    <div class="nav-mobile-langue">
+      <button class="langue-btn actif" onclick="changerLangue('fr')">FR</button>
+      <span class="langue-sep">|</span>
+      <button class="langue-btn" onclick="changerLangue('en')">EN</button>
+      <span class="langue-sep">|</span>
+      <button class="langue-btn" onclick="changerLangue('de')">DE</button>
+    </div>
+  </div>
+
+
+  <!-- HERO -->
+  <section class="page-hero hero-cabinet">
+    <div class="page-hero-fond"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="container page-hero-contenu">
+      <span class="surtitre fade-in" data-i18n="apropos.surtitre_hero">Notre histoire</span>
+      <h1 class="fade-in delai-1" data-i18n="apropos.titre_hero">Le cabinet</h1>
+      <div class="ligne-or fade-in delai-2"></div>
+      <p class="page-hero-lead fade-in delai-2" data-i18n="apropos.lead_hero">Un office notarial fondé sur la confiance, l'exigence et l'écoute.</p>
+      <div class="fil-ariane fade-in delai-3">
+        <a href="index.html" class="fil-lien" data-i18n="nav.accueil">Accueil</a>
+        <i class="ph ph-caret-right"></i>
+        <span data-i18n="nav.cabinet">Le cabinet</span>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- PORTRAIT -->
+  <section class="section portrait">
+    <div class="container">
+      <div class="grille-2">
+
+        <div class="portrait-visuel fade-in-gauche">
+          <div class="portrait-cadre">
+            <div class="portrait-initiales">TLB</div>
+            <div class="portrait-decoration"></div>
+          </div>
+          <div class="portrait-citation">
+            <i class="ph ph-quotes"></i>
+            <p data-i18n="apropos.citation">« L'acte notarial est un acte de confiance. Chaque dossier mérite une attention totale. »</p>
+            <span>— Maître Leon Thierry Braun</span>
+          </div>
+        </div>
+
+        <div class="portrait-texte fade-in-droite">
+          <span class="surtitre" data-i18n="apropos.surtitre_portrait">Le notaire</span>
+          <h2 data-i18n="apropos.titre_portrait">Maître Leon Thierry Braun</h2>
+          <div class="ligne-or"></div>
+          <p data-i18n="apropos.portrait_p1">Diplômé d'une grande école de droit et fort d'une expérience acquise au sein d'études notariales réputées, Maître Leon Thierry Braun a fondé son office avec une conviction : chaque client mérite une expertise sans compromis et une écoute véritable.</p>
+          <p style="margin-top:1.25rem" data-i18n="apropos.portrait_p2">Son parcours l'a conduit à maîtriser les subtilités du droit notarial dans ses dimensions les plus complexes — de la transmission patrimoniale aux opérations immobilières d'envergure, en passant par l'accompagnement des familles dans les moments les plus importants de leur vie.</p>
+          <p style="margin-top:1.25rem" data-i18n="apropos.portrait_p3">Maître Braun exerce en trois langues — français, anglais et allemand — pour accompagner au mieux une clientèle internationale exigeante et des dossiers à dimension transfrontalière.</p>
+
+          <div class="portrait-infos">
+            <div class="portrait-info">
+              <i class="ph ph-graduation-cap"></i>
+              <div>
+                <strong data-i18n="apropos.info1_titre">Formation juridique</strong>
+                <span data-i18n="apropos.info1_valeur">Grande école de droit</span>
+              </div>
+            </div>
+            <div class="portrait-info">
+              <i class="ph ph-translate"></i>
+              <div>
+                <strong data-i18n="apropos.info2_titre">Langues de travail</strong>
+                <span data-i18n="apropos.info2_valeur">Français · Anglais · Deutsch</span>
+              </div>
+            </div>
+            <div class="portrait-info">
+              <i class="ph ph-briefcase"></i>
+              <div>
+                <strong data-i18n="apropos.info3_titre">Expérience</strong>
+                <span data-i18n="apropos.info3_valeur">Études notariales réputées</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ENGAGEMENTS -->
+  <section class="section engagements-section">
+    <div class="container">
+
+      <div class="centrer fade-in">
+        <span class="surtitre" data-i18n="apropos.surtitre_engagements">Notre philosophie</span>
+        <h2 data-i18n="apropos.titre_engagements">Quatre engagements fondamentaux</h2>
+        <div class="ligne-or ligne-or-centre"></div>
+        <p class="lead" data-i18n="apropos.lead_engagements">Ces valeurs guident chaque acte, chaque conseil, chaque relation avec nos clients.</p>
+      </div>
+
+      <div class="engagements-grille">
+
+        <div class="engagement-card fade-in-gauche delai-1">
+          <div class="engagement-card-numero">01</div>
+          <div class="engagement-card-icone"><i class="ph ph-shield-check"></i></div>
+          <h3 data-i18n="apropos.eng1_titre">Intégrité</h3>
+          <p data-i18n="apropos.eng1_texte">Notre pratique repose sur une éthique irréprochable. Chaque acte que nous rédigeons engage notre responsabilité et notre honneur. La transparence et l'honnêteté sont nos principes inviolables.</p>
+        </div>
+
+        <div class="engagement-card fade-in-droite delai-1">
+          <div class="engagement-card-numero">02</div>
+          <div class="engagement-card-icone"><i class="ph ph-magnifying-glass"></i></div>
+          <h3 data-i18n="apropos.eng2_titre">Rigueur</h3>
+          <p data-i18n="apropos.eng2_texte">Chaque dossier est traité avec une précision absolue. Nous vérifions, analysons et sécurisons chaque aspect juridique avant d'apposer notre signature, pour vous offrir une protection totale.</p>
+        </div>
+
+        <div class="engagement-card fade-in-gauche delai-2">
+          <div class="engagement-card-numero">03</div>
+          <div class="engagement-card-icone"><i class="ph ph-handshake"></i></div>
+          <h3 data-i18n="apropos.eng3_titre">Proximité</h3>
+          <p data-i18n="apropos.eng3_texte">Nous croyons en une relation humaine et personnalisée. Vous n'êtes pas un numéro de dossier — vous êtes une personne avec une histoire unique, que nous prenons le temps de comprendre.</p>
+        </div>
+
+        <div class="engagement-card fade-in-droite delai-2">
+          <div class="engagement-card-numero">04</div>
+          <div class="engagement-card-icone"><i class="ph ph-lightbulb"></i></div>
+          <h3 data-i18n="apropos.eng4_titre">Innovation</h3>
+          <p data-i18n="apropos.eng4_texte">Sans jamais sacrifier la rigueur juridique, nous adoptons les outils et méthodes modernes pour vous offrir un service fluide, réactif et adapté aux exigences du monde contemporain.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- CHIFFRES -->
+  <section class="section-sm chiffres-section">
+    <div class="container">
+      <div class="chiffres-inner">
+        <div class="chiffre-bloc fade-in delai-1">
+          <span class="chiffre-grand">15<sup>+</sup></span>
+          <span class="chiffre-desc" data-i18n="apropos.chiffre_1_label">Années d'expérience</span>
+        </div>
+        <div class="chiffres-sep"></div>
+        <div class="chiffre-bloc fade-in delai-2">
+          <span class="chiffre-grand">4</span>
+          <span class="chiffre-desc" data-i18n="apropos.chiffre_2_label">Domaines d'expertise</span>
+        </div>
+        <div class="chiffres-sep"></div>
+        <div class="chiffre-bloc fade-in delai-3">
+          <span class="chiffre-grand">3</span>
+          <span class="chiffre-desc" data-i18n="apropos.chiffre_3_label">Langues de travail</span>
+        </div>
+        <div class="chiffres-sep"></div>
+        <div class="chiffre-bloc fade-in delai-4">
+          <span class="chiffre-grand">100<sup>%</sup></span>
+          <span class="chiffre-desc" data-i18n="apropos.chiffre_4_label">Confidentialité garantie</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- CTA -->
+  <section class="cta-bas fade-in">
+    <div class="container">
+      <div class="cta-bas-inner">
+        <div>
+          <h2 data-i18n="apropos.cta_titre">Prenez contact avec notre équipe</h2>
+          <p data-i18n="apropos.cta_texte">Nous vous accueillons dans un cadre confidentiel et professionnel.</p>
+        </div>
+        <a href="contact.html" class="btn btn-or btn-fleche" data-i18n="apropos.btn_rdv">Prendre rendez-vous</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <span class="footer-logo-titre">Office TL Braun</span>
+          <span class="footer-logo-sous">Notaire</span>
+          <p class="footer-desc">Un office notarial fondé sur la confiance, l'exigence et l'écoute.</p>
+        </div>
+        <div>
+          <span class="footer-titre-col" data-i18n="footer.navigation">Navigation</span>
+          <ul class="footer-liens">
+            <li><a href="index.html"        class="footer-lien" data-i18n="nav.accueil">Accueil</a></li>
+            <li><a href="a-propos.html"     class="footer-lien" data-i18n="nav.cabinet">Le cabinet</a></li>
+            <li><a href="nos-services.html" class="footer-lien" data-i18n="nav.services">Services</a></li>
+            <li><a href="contact.html"      class="footer-lien" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <span class="footer-titre-col" data-i18n="footer.contact">Contact</span>
+          <div class="footer-contact-item">
+            <i class="ph ph-phone footer-contact-icone"></i>
+            <span>+33 6 09 80 28 21</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="ph ph-envelope footer-contact-icone"></i>
+            <span>info@office-tlbraune.fr</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright" data-i18n="footer.copyright">© 2026 Office TL Braun — Tous droits réservés</p>
+        <div class="footer-mentions">
+          <a href="#" class="footer-mention-lien" data-i18n="footer.mentions">Mentions légales</a>
+          <a href="#" class="footer-mention-lien" data-i18n="footer.confidentialite">Politique de confidentialité</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="animations.js"></script>
+  <script src="i18n.js"></script>
+
+</body>
+</html>
